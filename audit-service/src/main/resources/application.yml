@@ -1,0 +1,14 @@
+server:
+  port: ${PORT:8085}
+
+spring:
+  application.name: audit-service
+  datasource:
+    url: ${AUDIT_DB_URL:jdbc:h2:file:./data/audit;AUTO_SERVER=FALSE}
+    username: sa
+    password: ""
+  sql.init.mode: always
+
+audit:
+  # Shared secret the MCP server sends as a bearer token. No default on purpose.
+  token: ${AUDIT_SERVICE_TOKEN}

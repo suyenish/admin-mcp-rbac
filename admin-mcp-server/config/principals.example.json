@@ -1,0 +1,5 @@
+[
+  { "id": "alan-viewer",    "role": "viewer",   "apiKeySha256": "428d2ac3da6ce4eb5cc58762a03af655a5d836bdecd00b0305afc7b2aa81adfd" },
+  { "id": "grace-operator", "role": "operator", "apiKeySha256": "4a7c449d22a99026fac16a47621ff68792ff589f72334ea3950ce186a5615e9a" },
+  { "id": "ada-admin",      "role": "admin",    "apiKeySha256": "ac5bb3526d3be432ba19fb1fc0712d350c160bd2169cd24401c9fcaeaac2d860" }
+]
